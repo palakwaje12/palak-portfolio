@@ -1,3 +1,5 @@
+https://palak-portfolio-pi.vercel.app
+Personal portfolio built with React, TypeScript, Tailwind CSS and Motion. Showcasing my projects, skills and journey as a software engineering student.
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
