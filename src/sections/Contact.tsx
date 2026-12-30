@@ -30,17 +30,21 @@ const Contact = () => {
               GET IN TOUCH
             </p>
 
-            <h2 className="text-4xl md:text-6xl lg:text-7xl
-              font-bold font-['Space_Grotesk']
-              text-white leading-tight mb-7">
-              Have an idea?
-              <br />
-              <span className="font-['Playfair_Display'] italic
-                font-medium text-transparent bg-clip-text
-                bg-gradient-to-r from-[#A78BFA] to-[#BD6652]
-                Let's make it happen.
-              </span>
-            </h2>
+            <h2
+  className="text-4xl md:text-6xl lg:text-7xl
+  font-bold font-['Space_Grotesk']
+  text-white leading-tight mb-7"
+>
+  Have an idea?
+  <br />
+  <span
+    className="font-['Playfair_Display'] italic
+    font-medium text-transparent bg-clip-text
+    bg-gradient-to from-[#A78BFA] to-[#BD6652]"
+  >
+    Let's make it happen.
+  </span>
+</h2> 
 
             <p className="text-[#94A3B8] text-base md:text-lg
               leading-relaxed max-w-xl mb-10">
