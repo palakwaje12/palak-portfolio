@@ -1,0 +1,86 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+
+  --dark-bg: #0B0D17;
+  --dark-card: #151A2B;
+
+  --cream: #FAF7F0;
+  --peach: #FCECE4;
+  --white: #FFFFFF;
+
+  --navy: #202A43;
+  --terracotta: #BD6652;
+  --lavender: #A78BFA;
+  --blue: #38BDF8;
+
+  color: #F8FAFC;
+  background: var(--dark-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--dark-bg);
+  color: #F8FAFC;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--terracotta);
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+section {
+  position: relative;
+  isolation: isolate;
+}
+
+section > * {
+  position: relative;
+  z-index: 2;
+} 
+/* Consistent section spacing */
+section {
+  width: 100%;
+  padding-top: 120px;
+  padding-bottom: 120px;
+} 
+
+/* Center the main content of every section */
+section > div {
+  width: 100%;
+  max-width: 1152px;
+  margin-left: auto;
+  margin-right: auto;
+} 
+
+/* Prevent horizontal overflow */
+html,
+body,
+#root {
+  width: 100%;
+  overflow-x: hidden;
+}
